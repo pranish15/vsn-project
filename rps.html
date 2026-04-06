@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="rps.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="bg-grid"></div>
+
+  <div class="container">
+
+    <header>
+      <h1 class="title">ROCK<span class="dot">·</span>PAPER<span class="dot">·</span>SCISSORS</h1>
+      <p class="subtitle">YOU vs CPU</p>
+    </header>
+
+    <!-- Score Board -->
+    <div class="scoreboard">
+      <div class="score-block">
+        <span class="score-label">YOU</span>
+        <span class="score-num" id="player-score">0</span>
+      </div>
+      <div class="score-divider">:</div>
+      <div class="score-block">
+        <span class="score-num" id="cpu-score">0</span>
+        <span class="score-label">CPU</span>
+      </div>
+    </div>
+
+    <!-- Arena -->
+    <div class="arena">
+      <div class="side player-side">
+        <div class="choice-display" id="player-display">
+          <span class="choice-icon" id="player-icon">❓</span>
+        </div>
+        <p class="side-label">YOUR PICK</p>
+      </div>
+
+      <div class="vs-block">
+        <span class="vs-text">VS</span>
+        <div class="result-msg" id="result-msg">Choose your weapon!</div>
+      </div>
+
+      <div class="side cpu-side">
+        <div class="choice-display" id="cpu-display">
+          <span class="choice-icon" id="cpu-icon">❓</span>
+        </div>
+        <p class="side-label">CPU PICK</p>
+      </div>
+    </div>
+
+    <!-- Weapons -->
+    <div class="weapons">
+      <button class="weapon-btn" data-choice="rock" title="Rock">
+        <span class="weapon-icon">🪨</span>
+        <span class="weapon-name">ROCK</span>
+      </button>
+      <button class="weapon-btn" data-choice="paper" title="Paper">
+        <span class="weapon-icon">📄</span>
+        <span class="weapon-name">PAPER</span>
+      </button>
+      <button class="weapon-btn" data-choice="scissors" title="Scissors">
+        <span class="weapon-icon">✂️</span>
+        <span class="weapon-name">SCISSORS</span>
+      </button>
+    </div>
+
+    <button class="reset-btn" id="reset-btn">RESET SCORE</button>
+
+  </div>
+
+  <script src="rps.js"></script>
+</body>
+</html>
